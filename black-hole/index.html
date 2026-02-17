@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Event Horizon | Interactive Experience</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;700;900&family=Exo:wght@300;400;600&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <!-- AUDIO: Ambient Deep Space -->
+    <!-- Note: Autoplay policies might block this until user interaction -->
+    <audio id="ambient-sound" loop>
+        <!-- Using a placeholder or generated sound if available, checking implementation plan -->
+        <!-- For now, we'll implement the logic to play it on first interaction -->
+    </audio>
+
+    <!-- UI Overlay -->
+    <nav class="glass-nav">
+        <div class="logo">SINGULARITY</div>
+        <div class="nav-links">
+            <a href="#" data-target="about" class="nav-item">About</a>
+            <a href="#" data-target="projects" class="nav-item">Projects</a>
+            <a href="#" data-target="contact" class="nav-item">Contact</a>
+        </div>
+    </nav>
+
+    <div class="hero-content">
+        <h1 class="glitch-text" data-text="DUKE FRANKLIN">DUKE FRANKLIN</h1>
+        <p class="subtitle">Enter the Void</p>
+        <div class="instruction">Click anywhere to spawn a singularity</div>
+    </div>
+
+    <div id="content-overlay" class="hidden">
+        <div class="content-text">
+            <h2 id="section-title">Section Title</h2>
+            <div id="section-body">Content goes here...</div>
+            <button id="close-overlay">Return to Space</button>
+        </div>
+    </div>
+
+    <div id="restart-overlay">
+        <h2>Restart The Journey</h2>
+    </div>
+
+    <!-- White Flash for Big Bang -->
+    <div id="big-bang-flash"></div>
+
+    <!-- 3D Canvas Container -->
+    <div id="canvas-container"></div>
+
+    <!-- Scripts -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <!-- Post Processing dependencies -->
+    <script src="https://cdn.jsdelivr.net/npm/three@0.128.0/examples/js/postprocessing/EffectComposer.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/three@0.128.0/examples/js/postprocessing/RenderPass.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/three@0.128.0/examples/js/postprocessing/ShaderPass.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/three@0.128.0/examples/js/shaders/CopyShader.js"></script>
+
+    <script src="js/script.js"></script>
+</body>
+
+</html>
