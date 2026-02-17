@@ -1,2 +1,0 @@
-# singularity
-my potfolio
